@@ -1,18 +1,17 @@
-# KohlSoft
+# KohlSharp
 
-A soft black and white Discord theme for Vencord with rounded corners, by **MJdev**.
+A soft black and white Discord theme for Vencord with sharp corners, by **MJDev**.
 
-Version 1.0.0
+<img src="Kohl-palette.png" alt="Kohl colour palette and font" width="600">
+
+Version 1.2.0
 
 ## Features
 
-- Rounded corners throughout
-- Circle profile pictures, as in default Discord
-- Soft off-black background with off-white text, so contrast stays comfortable
+- Sharp corners throughout
+- Square profile pictures, with the circle behind them removed
 - Soft white highlight and white side bar on messages that ping you
-- Maple Mono across the interface, chat and code blocks
 - Monochrome buttons, links (underlined) and syntax highlighting
-- Muted colour kept for status, alerts, warnings and code diffs
 
 ## Requirements
 
@@ -24,29 +23,13 @@ The theme headers also list BetterDiscord as compatible.
 
 ## Install
 
-1. Download `KohlSoft.theme.css`.
+1. Download `KohlSharp.theme.css`.
 2. In Discord, open **Settings → Vencord → Themes → Local Themes**.
 3. Click **Open Themes Folder** and move the file there.
 4. Click **Load missing Themes**.
 5. Enable the theme.
 
 **Updating:** replace the old file in the themes folder, then press `Ctrl+R`.
-
-## Colours
-
-| Use | Value |
-|---|---|
-| Background | `#151515` |
-| Input and code background | `#1c1c1c` |
-| Raised panel | `#1e1e1e` |
-| Border | `#313131` |
-| Body text | `#d4d4d4` |
-| Headings and names | `#e4e4e4` |
-| Muted text | `#9e9e9e` |
-| Green (online, success) | `#b5b96e` |
-| Yellow (idle, warning) | `#e7c37c` |
-| Red (busy, error) | `#d86f5e` |
-| Ping highlight | `rgba(228, 228, 228, 0.1)` |
 
 ## Customising
 
